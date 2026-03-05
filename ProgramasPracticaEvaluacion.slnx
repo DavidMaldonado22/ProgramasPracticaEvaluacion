@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ProgramaFuncional/ProgramaFuncional.csproj" Id="55d5ada8-0ac1-4da9-9e21-da83c811441e" />
+  <Project Path="VersionDos/VersionDos.csproj" Id="f082ddc1-1422-4a67-92da-87d1b6b8ce42" />
+  <Project Path="VersionTres/VersionTres.csproj" Id="5fea8976-07fa-4974-8cb2-fd75ede6e4e7" />
+  <Project Path="VersionUno/VersionUno.csproj" />
+</Solution>
